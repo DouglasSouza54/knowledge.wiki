@@ -1,22 +1,3 @@
-[Skip to the content](https://itproland.com.br/veeam-utilizando-backup-proxy-no-linux/#site-content)
-[IT PRO LAND](https://itproland.com.br/)
-
-Compartilhando conhecimento com Profissionais de TI
-[Home](https://itproland.com.br/)
-[Veeam](https://itproland.com.br/category/veeam/)
-[Veeam Backup & Replication](https://itproland.com.br/category/veeam-backup-replication/)
-[Veeam Backup for AWS](https://itproland.com.br/category/veeam-backup-for-aws/)
-[Veeam Backup for Azure](https://itproland.com.br/category/veeam-backup-for-microsoft-azure/)
-[Veeam Backup for Google Cloud](https://itproland.com.br/category/veeam-backup-for-google-cloud/)
-[Sobre](https://itproland.com.br/sobre/)
-
-Veeam B&R – Utilizando Backup Proxy no Linux
-março 16, 2020 by [Wesley Martins Silva](https://itproland.com.br/author/wesmrt/)
-[Veeam Backup & Replication](https://itproland.com.br/category/veeam-backup-replication/)[backup](https://itproland.com.br/tag/backup/), [linux](https://itproland.com.br/tag/linux/), [proxy](https://itproland.com.br/tag/proxy/), [v10](https://itproland.com.br/tag/v10/), [veeam](https://itproland.com.br/tag/veeam/)
-
-
- 
-
 Olá, pessoal!
 
 Uma das novidades da nova versão do Veeam é a possibilidade de utilizar sistemas operacionais Linux para a função de Proxy. Para quem não conhece ou não usa ainda, essa função tem alguns objetivos na infraestrutura do Veeam:
