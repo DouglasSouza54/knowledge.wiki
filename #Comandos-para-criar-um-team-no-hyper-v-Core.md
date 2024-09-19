@@ -2,7 +2,7 @@ get-netadapter
  
 New-NetLbfoTeam -Name "Team1" -TeamMembers "NIC1","NIC2" -TeamingMode LACP 
 New-VMSwitch -name vEthernet -NetAdapterName (EnterAdapterNameHere) -AllowManagementOs $true
-------"caso de proema de resolução de nome" (New-VMSwitch -Name VLAN_ALL -NetAdapterName "TEAM1" -AllowManagementOS $true -ComputerName "xxx.xxx.xxx.xxx")
+------"caso de problema de resolução de nome" (New-VMSwitch -Name VLAN_ALL -NetAdapterName "TEAM1" -AllowManagementOS $true -ComputerName "xxx.xxx.xxx.xxx")
 Get-VMNetworkAdapter -SwitchName switch-name -ManagementOS | Set-VMNetworkAdapterVlan -Access -VlanId VlanID
 Set-VMSwitch -Name <vSwitchName> -EnableSoftwareRsc $false
 Disable-NetAdapterRsc -Name
