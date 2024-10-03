@@ -1,0 +1,3 @@
+- Copiar a pasta "Zabbix" para a raiz;
+- instalar o Zabbix com o seguinte comando: .\zabbix_agentd.exe -i -c .\zabbix_agentd.conf
+- Executar o serviço do Zabbix
