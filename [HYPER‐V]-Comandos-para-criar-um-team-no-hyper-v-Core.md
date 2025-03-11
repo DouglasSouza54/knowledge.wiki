@@ -30,3 +30,10 @@ Adicionar PURE -
 mpiocpl -> Discovery Multi-Paths -> Marcar duas caixas e selecionar a pure
  
 Desmarcar a caixa Elegivel
+
+------------------------------------------------------------
+New-NetLbfoTeam -Name "Team1" -TeamMembers "NIC1","NIC2" -TeamingMode LACP 
+New-VMSwitch -name (EnterNameHere) -NetAdapterName (EnterAdapterNameHere) -AllowManagementOs $true
+Get-VMNetworkAdapter -SwitchName switch-name -ManagementOS | Set-VMNetworkAdapterVlan -Access -VlanId VlanID
+Set-VMSwitch -Name <vSwitchName> -EnableSoftwareRsc $false
+Disable-NetAdapterRsc -Name
